@@ -32,7 +32,7 @@ or its firmware.
 
 **Mac (test version, testers wanted):** download
 `YardLink-for-Lymow-<version>-mac-universal.dmg` from the
-[Mac test release](https://github.com/HalcyonLogic/yardlink-releases/releases/tag/v0.8.1-mac),
+[latest version](https://github.com/HalcyonLogic/yardlink-releases/releases/latest),
 open it and drag YardLink for Lymow into Applications.
 
 - macOS 12 or later; one download for Apple silicon and Intel Macs.
@@ -52,6 +52,9 @@ open it and drag YardLink for Lymow into Applications.
 - Mowing progress as the mower reports it: cut ground filled in, finished
   zones solid
 - Start, pause, dock, mow all zones or chosen zones
+- Drive a stuck mower free from the camera screen, with the blades off and
+  at low speed; it stops as soon as you let go
+- Mowing History: each run's map, stats and alerts, as in the phone app
 - Mowing settings, global and per zone
 - Scheduled tasks, the same as the phone app's Task Setup
 - Mower errors explained in the Lymow app's own words, with how to fix them
