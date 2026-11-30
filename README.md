@@ -1,6 +1,6 @@
 # YardLink for Lymow
 
-A free app for the **Lymow One Plus** robot mower, for Windows and Linux.
+A free app for the **Lymow One Plus** robot mower, for Windows and Linux, with a Mac test version.
 
 YardLink is unofficial, not made by Lymow. Lymow's R&D team reviewed it and
 approved sharing it with the community.
@@ -29,6 +29,19 @@ or its firmware.
   later and Pop!_OS 22.04 or later, should work too.
 - YardLink then appears among your apps.
 - Uninstall with `sudo apt remove yardlink-for-lymow`.
+
+**Mac (test version, testers wanted):** download
+`YardLink-for-Lymow-<version>-mac-universal.dmg` from the
+[Mac test release](https://github.com/HalcyonLogic/yardlink-releases/releases/tag/v0.8.1-mac),
+open it and drag YardLink for Lymow into Applications.
+
+- macOS 12 or later; one download for Apple silicon and Intel Macs.
+- It passes its start-up checks on both kinds of Mac, but nobody has used it
+  on a real Mac yet. If you try it, please say how it went in
+  [Issues](https://github.com/HalcyonLogic/yardlink-releases/issues).
+- It isn't notarised by Apple: the first time, open it once, then click
+  **Open Anyway** in System Settings > Privacy & Security.
+- Uninstall by dragging it from Applications to the Bin.
 
 ## What it does
 
@@ -60,8 +73,9 @@ your account.
 - The app isn't code-signed, so Windows may say "unknown publisher". Click
   **More info**, then **Run anyway**. AVG or Avast may analyse it for a moment
   the first time it runs.
-- Your sign-in is stored only on your computer: encrypted by Windows, or on
-  Linux in your desktop's keyring (or a file only your user can read). The app
+- Your sign-in is stored only on your computer: encrypted by Windows, on Linux
+  in your desktop's keyring (or a file only your user can read), on a Mac in
+  your login keychain. The app
   talks only to Lymow's cloud, the free Open-Meteo weather service, and
   GitHub, to check for a newer YardLink.
 - At Lymow's request the source code isn't public. If you'd like to review it,
