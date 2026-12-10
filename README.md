@@ -55,7 +55,7 @@ open it and drag YardLink for Lymow into Applications.
 - Drive a stuck mower free from the camera screen, with the blades off and
   at low speed; it stops as soon as you let go
 - Mowing History: each run's map, stats and alerts, as in the phone app
-- Mowing settings, global and per zone
+- Mowing settings, global, per zone and per passage
 - Scheduled tasks, the same as the phone app's Task Setup
 - Mower errors explained in the Lymow app's own words, with how to fix them
 - Alerts as desktop notifications
