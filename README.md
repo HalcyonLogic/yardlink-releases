@@ -1,6 +1,6 @@
 # YardLink for Lymow
 
-A free app for the **Lymow One Plus** robot mower, for Windows and Linux, with a Mac test version.
+A free app for the **Lymow One Plus** robot mower, for Windows, Linux and Mac.
 
 YardLink is unofficial, not made by Lymow. Lymow's R&D team reviewed it and
 approved sharing it with the community.
@@ -30,15 +30,12 @@ or its firmware.
 - YardLink then appears among your apps.
 - Uninstall with `sudo apt remove yardlink-for-lymow`.
 
-**Mac (test version, testers wanted):** download
+**Mac:** download
 `YardLink-for-Lymow-<version>-mac-universal.dmg` from the
 [latest version](https://github.com/HalcyonLogic/yardlink-releases/releases/latest),
 open it and drag YardLink for Lymow into Applications.
 
 - macOS 12 or later; one download for Apple silicon and Intel Macs.
-- It passes its start-up checks on both kinds of Mac, but nobody has used it
-  on a real Mac yet. If you try it, please say how it went in
-  [Issues](https://github.com/HalcyonLogic/yardlink-releases/issues).
 - It isn't notarised by Apple: the first time, open it once, then click
   **Open Anyway** in System Settings > Privacy & Security.
 - Uninstall by dragging it from Applications to the Bin.
@@ -61,6 +58,9 @@ open it and drag YardLink for Lymow into Applications.
 - Alerts as desktop notifications
 - Tells you when a newer YardLink is published (checked once a day; can be
   turned off)
+- Extras, each with its own switch: days since each zone was mowed, an aerial
+  photo under the map, export of the mowing history to a spreadsheet,
+  maintenance reminders, and Do Not Disturb that follows the sun
 
 It opens in a phone-shaped window that looks and works like the Lymow app.
 **Switch to desktop layout**, on the Home screen, gives a larger layout with
@@ -80,7 +80,9 @@ your account.
   in your desktop's keyring (or a file only your user can read), on a Mac in
   your login keychain. The app
   talks only to Lymow's cloud, the free Open-Meteo weather service, and
-  GitHub, to check for a newer YardLink.
+  GitHub, to check for a newer YardLink. If you turn on the photo under the
+  map, it also fetches aerial photos of your yard from the photo provider
+  for your area (Swiss, Dutch, French or US government imagery, or Esri).
 - At Lymow's request the source code isn't public. If you'd like to review it,
   open an issue here and it can be shared with you privately.
 
